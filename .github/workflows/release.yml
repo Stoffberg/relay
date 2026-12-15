@@ -20,10 +20,10 @@ jobs:
             os: macos-latest
             archive: tar.gz
           - target: x86_64-unknown-linux-gnu
-            os: blacksmith-4vcpu-ubuntu-2404
+            os: blacksmith-2vcpu-ubuntu-2404
             archive: tar.gz
           - target: aarch64-unknown-linux-gnu
-            os: blacksmith-4vcpu-ubuntu-2404
+            os: blacksmith-2vcpu-ubuntu-2404
             archive: tar.gz
             use_cross: true
           - target: x86_64-pc-windows-msvc
@@ -73,7 +73,7 @@ jobs:
 
   release:
     needs: build
-    runs-on: blacksmith-4vcpu-ubuntu-2404
+    runs-on: blacksmith-2vcpu-ubuntu-2404
 
     steps:
       - uses: actions/checkout@v4
